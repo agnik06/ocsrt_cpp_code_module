@@ -1,0 +1,8 @@
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/ocsort_lib.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/ocsort_cpp_tracker.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/edit_cache.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/rebuild_cache.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/list_install_components.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/install.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/install/local.dir
+/home/agnik/ocsort_cpp_tracker/build/CMakeFiles/install/strip.dir

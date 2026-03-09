@@ -1,0 +1,2 @@
+/usr/bin/ar qc libocsort_lib.a CMakeFiles/ocsort_lib.dir/src/KalmanFilter.cpp.o CMakeFiles/ocsort_lib.dir/src/KalmanBoxTracker.cpp.o CMakeFiles/ocsort_lib.dir/src/Utilities.cpp.o CMakeFiles/ocsort_lib.dir/src/Association.cpp.o CMakeFiles/ocsort_lib.dir/src/OCSort.cpp.o CMakeFiles/ocsort_lib.dir/src/lapjv.cpp.o
+/usr/bin/ranlib libocsort_lib.a
