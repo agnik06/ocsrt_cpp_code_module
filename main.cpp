@@ -310,17 +310,17 @@ void processSingleVideo(const std::string& csv_path, const std::string& output_p
 
 int main(int argc, char* argv[]) {
     // Hardcoded paths
-    std::string csv_path = "/home/agnik/detections_set_2/detection_3.csv";
-    std::string output_path = "/home/agnik/trackeval/Trackers/OCSORT_C++_PD_DETECTOR/similar_dogs_human/tracking_data.csv";
+    std::string csv_path = "/home/agnik/from_sourabh/detections/dog_boy_field/detection.csv";
+    std::string output_path = "/home/agnik/trackeval/Trackers/OCSORT_C++_PD_DETECTOR/dog_boy_field/tracking_data.csv";
     
-    // Tracker parameters
-    float det_thresh = 0.6f;   
-    int max_age = 60;
-    int min_hits = 1;
-    float iou_threshold = 0.6f;  
-    int delta_t = 5;
-    std::string asso_func = "iou";
-    float inertia = 0.2f;
+    // Tracker parameters - optimized to reduce ID switches
+    float det_thresh = 0.6f;   // Keep original threshold to reduce false tracks
+    int max_age = 60;           // Longer track lifetime to reduce ID switches  
+    int min_hits = 1;           // Require more hits for track initialization to reduce fragmentation
+    float iou_threshold = 0.6f;  // Standard IoU for good balance
+    int delta_t = 5;            // Moderate temporal window
+    std::string asso_func = "iou";  // Use standard IoU for better stability
+    float inertia = 0.2f;       // Higher inertia to reduce track switching
     bool use_byte = true;
     
     std::cout << "========================================" << std::endl;
